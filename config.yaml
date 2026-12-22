@@ -1,0 +1,12 @@
+example: example/KAJIKI_2025082300.npz
+checkpoint: weight.pth
+device: cuda
+seed: 42
+batch: 20
+design_steps: 300
+reconstruction_steps: 1000
+learning_rate: 0.1
+radius_km: 500
+min_distance: 4
+background_weight: 0.2
+observation_weight: 0.5
